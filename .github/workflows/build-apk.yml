@@ -1,0 +1,47 @@
+name: Compilar APK
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Instalar Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Preparar Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Compilar la APK
+        run: ./gradlew assembleDebug --stacktrace
+
+      - name: Renombrar la APK
+        run: cp app/build/outputs/apk/debug/*.apk Xkipxongs.apk
+
+      - name: Guardar la APK como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: Xkipxongs-apk
+          path: Xkipxongs.apk
+
+      - name: Publicar en Releases
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ github.ref_name }}" Xkipxongs.apk \
+            --title "Xkipxongs ${{ github.ref_name }}" \
+            --notes "APK lista para instalar. Descárgala, ábrela en tu móvil Android (8.0 o superior) y permite la instalación de orígenes desconocidos."
