@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">Xkipxongs</string>
+    <string name="accessibility_description">
+        Xkipxongs controla tu música mediante gestos en el lector de huella.
+        Permite cambiar canciones y ajustar el volumen deslizando el dedo
+        sin necesidad de tocar la pantalla.
+    </string>
+    <string name="desc_app_logo">Xkipxongs, control de música por gestos</string>
+    <string name="desc_btn_toggle">Botón para activar o desactivar el servicio de control de música</string>
+    <string name="desc_btn_settings">Abrir configuración de gestos y sensibilidad</string>
+    <string name="desc_btn_accessibility">Ir a los ajustes de accesibilidad del teléfono para permitir el uso del lector de huellas</string>
+
+    <!-- Cadenas de la Interfaz -->
+    <string name="btn_activate">Activar</string>
+    <string name="btn_deactivate">Desactivar</string>
+    <string name="status_active">✅ Activo</string>
+    <string name="status_inactive">❌ Inactivo</string>
+    <string name="btn_config_gestures">⚙️ Configurar gestos</string>
+    <string name="btn_enable_fingerprint">👆 Activar gestos de huella</string>
+    <string name="subtitle_main">Controla tu música sin tocar la pantalla</string>
+
+    <!-- Onboarding Step 1 -->
+    <string name="onboarding_title_1">Bienvenido a Xkipxongs</string>
+    <string name="onboarding_desc_1">Controla tu música sin tocar la pantalla.\nActiva solo las funciones que quieras usar.</string>
+    <string name="onboarding_btn_1">Empezar →</string>
+
+    <!-- Onboarding Step 2 -->
+    <string name="onboarding_title_2">Paso Crítico: Accesibilidad</string>
+    <string name="onboarding_desc_2">Para detectar la huella y los botones de volumen, debes activar el servicio:\n\n1. Pulsa el botón de abajo.\n2. Busca \'Xkipxongs\' en la lista.\n3. Activa el interruptor.\n\nEs necesario para \'leer\' tus gestos físicos.</string>
+    <string name="onboarding_btn_2">Ir a Ajustes ahora →</string>
+
+    <!-- Onboarding Step 3 -->
+    <string name="onboarding_title_3">Gestos de Huella</string>
+    <string name="onboarding_desc_3">Una vez activo, podrás:\n\n• Deslizar ↑/↓ : Cambiar canción.\n• Deslizar ←/→ : Subir/Bajar volumen.\n\nFunciona con la pantalla apagada.</string>
+    <string name="onboarding_btn_3">Siguiente →</string>
+
+    <!-- Onboarding Step 4 -->
+    <string name="onboarding_title_4">Botones de Volumen</string>
+    <string name="onboarding_desc_4">• Doble clic VOL ▲ : Siguiente canción.\n• Doble clic VOL ▼ : Anterior canción.\n\nUna pulsación simple seguirá funcionando normalmente.</string>
+    <string name="onboarding_btn_4">Siguiente →</string>
+
+    <!-- Onboarding Step 5 -->
+    <string name="onboarding_title_5">Agitar el móvil</string>
+    <string name="onboarding_desc_5">¡También puedes agitarlo para saltar de canción!\n\nPerfecto para cuando vas corriendo o con guantes.</string>
+    <string name="onboarding_btn_5">Siguiente →</string>
+
+    <!-- Onboarding Step 6: Batería -->
+    <string name="onboarding_title_battery">Batería: Sin Restricciones</string>
+    <string name="onboarding_desc_battery">Para que el agite y la huella funcionen SIEMPRE, Android no debe cerrar la app.\n\n1. Pulsa el botón.\n2. Busca \'Xkipxongs\'.\n3. Selecciona \'Sin restricciones\' o \'No optimizar\'.</string>
+    <string name="onboarding_btn_battery">Ajustar Batería →</string>
+
+    <!-- Onboarding Step 7: Configurado -->
+    <string name="onboarding_title_6">¡Todo listo!</string>
+    <string name="onboarding_desc_6">Has configurado los permisos necesarios.\n\nRecuerda pulsar \'ACTIVAR\' en la pantalla principal para que empiece la magia.\n\n¡Disfruta!</string>
+    <string name="onboarding_btn_6">Terminar →</string>
+
+    <string name="btn_skip">Saltar tutorial</string>
+    <string name="btn_save">Guardar configuración</string>
+    <string name="title_settings">⚙️ Configuración</string>
+    <string name="section_volume">🔊 Botones de volumen</string>
+    <string name="section_headset">🎧 Perfiles de Auriculares</string>
+    <string name="headset_profile_label">Perfil actual:</string>
+    <string name="headset_btn_new">Nuevo</string>
+    <string name="headset_btn_delete">Borrar</string>
+    <string name="headset_mapping_instructions">Pulsa un botón en tus cascos para mapearlo:</string>
+    <string name="headset_detected">Detectado: %1$s</string>
+    <string name="headset_assign_to">Asignar %1$s a:</string>
+    <string name="headset_no_button">Pulsa un botón de tus cascos...</string>
+    <string name="headset_profile_default">Estándar</string>
+    <string name="btn_test_headset">Modo Prueba / Mapeo</string>
+    <string name="headset_test_active">¡MODO MAPEO ACTIVO! Pulsa botones en tus cascos.</string>
+    <string name="headset_test_inactive">Pulsa para empezar a mapear</string>
+    <string name="headset_key_hook">Botón Central / Hook</string>
+    <string name="headset_key_next">Botón Siguiente</string>
+    <string name="headset_key_prev">Botón Anterior</string>
+    <string name="section_fingerprint">👆 Lector de huella</string>
+    <string name="section_shake">📳 Agitar teléfono</string>
+    <string name="section_language">🌐 Idioma / Language</string>
+
+    <string name="label_volume_instructions">VOL ▲▲ → Siguiente canción\nVOL ▼▼ → Canción anterior</string>
+    <string name="label_double_press_speed">Velocidad de doble pulsación</string>
+    <string name="label_press_time">Tiempo entre pulsaciones: %1$dms</string>
+
+    <string name="label_headset_single">Botón único (auriculares simples)</string>
+    <string name="label_headset_next">Botón ⏭ siguiente (auriculares 3 botones)</string>
+    <string name="label_headset_prev">Botón ⏮ anterior (auriculares 3 botones)</string>
+
+    <string name="label_finger_up">Deslizar ↑ hacia arriba</string>
+    <string name="label_finger_down">Deslizar ↓ hacia abajo</string>
+    <string name="label_finger_left">Deslizar ← hacia la izquierda</string>
+    <string name="label_finger_right">Deslizar → hacia la derecha</string>
+
+    <string name="label_shake_action">Acción al agitar</string>
+    <string name="label_shake_vibrate">Vibrar al detectar el agite</string>
+    <string name="label_shake_sensitivity">Sensibilidad del agite</string>
+    <string name="label_very_sensitive">Muy sensible</string>
+    <string name="label_very_strong">Muy fuerte</string>
+    <string name="label_shake_warning">⚠️ Si se activa solo en el bolsillo, sube la sensibilidad hacia \'Muy fuerte\'.</string>
+
+    <string name="msg_config_saved">✅ Configuración guardada</string>
+    <string name="btn_repeat_tutorial">Repetir Tutorial</string>
+
+    <string name="sens_very_high">Sensibilidad: Muy alta — se activa con poco movimiento</string>
+    <string name="sens_high">Sensibilidad: Alta</string>
+    <string name="sens_normal">Sensibilidad: Normal (recomendada)</string>
+    <string name="sens_low">Sensibilidad: Baja — hay que agitar bastante</string>
+    <string name="sens_very_low">Sensibilidad: Muy baja — agite fuerte</string>
+    <string name="action_next">Siguiente canción</string>
+    <string name="action_previous">Canción anterior</string>
+    <string name="action_play_pause">Play / Pause</string>
+    <string name="action_vol_up">Subir volumen</string>
+    <string name="action_vol_down">Bajar volumen</string>
+    <string name="action_none">Nada</string>
+    <string name="select_language">Selecciona tu idioma / Select your language</string>
+    <string name="app_logo_text">XKIPXONGS</string>
+    <string name="app_logo_subtitle">MUSIC CONTROLLER</string>
+    <string name="desc_next_icon">Icono de siguiente</string>
+</resources>
