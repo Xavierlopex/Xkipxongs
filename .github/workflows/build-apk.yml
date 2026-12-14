@@ -2,8 +2,8 @@ name: Compilar APK
 
 on:
   push:
-    tags:
-      - "v*"
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -38,10 +38,15 @@ jobs:
           path: Xkipxongs.apk
 
       - name: Publicar en Releases
-        if: startsWith(github.ref, 'refs/tags/')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "${{ github.ref_name }}" Xkipxongs.apk \
-            --title "Xkipxongs ${{ github.ref_name }}" \
-            --notes "APK lista para instalar. Descárgala, ábrela en tu móvil Android (8.0 o superior) y permite la instalación de orígenes desconocidos."
+          VERSION="v$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)"
+          if gh release view "$VERSION" >/dev/null 2>&1; then
+            gh release upload "$VERSION" Xkipxongs.apk --clobber
+          else
+            gh release create "$VERSION" Xkipxongs.apk \
+              --target "${{ github.sha }}" \
+              --title "Xkipxongs $VERSION" \
+              --notes "APK lista para instalar. Descárgala, ábrela en tu móvil Android (8.0 o superior) y permite la instalación de orígenes desconocidos."
+          fi
